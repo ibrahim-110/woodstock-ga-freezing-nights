@@ -1,0 +1,15 @@
+station_id,station_name,month,winters,avg_nights_32F_or_below,avg_nights_20F_or_below
+USW00053873,Cartersville Airport,October,25,1.1,0.0
+USW00053873,Cartersville Airport,November,25,8.2,0.2
+USW00053873,Cartersville Airport,December,25,14.7,1.1
+USW00053873,Cartersville Airport,January,25,18.8,4.3
+USW00053873,Cartersville Airport,February,25,12.9,1.1
+USW00053873,Cartersville Airport,March,25,6.1,0.1
+USW00053873,Cartersville Airport,April,25,1.2,0.0
+USW00063813,"Cobb County International Airport (McCollum Field), Kennesaw",October,7,0.1,0.0
+USW00063813,"Cobb County International Airport (McCollum Field), Kennesaw",November,7,4.0,0.1
+USW00063813,"Cobb County International Airport (McCollum Field), Kennesaw",December,7,10.7,0.9
+USW00063813,"Cobb County International Airport (McCollum Field), Kennesaw",January,7,15.7,2.4
+USW00063813,"Cobb County International Airport (McCollum Field), Kennesaw",February,7,8.6,0.7
+USW00063813,"Cobb County International Airport (McCollum Field), Kennesaw",March,7,2.9,0.0
+USW00063813,"Cobb County International Airport (McCollum Field), Kennesaw",April,7,0.4,0.0

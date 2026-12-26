@@ -1,0 +1,9 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright 2026 Woodstock Water Damage Restoration
+
+The tables and text in this repository are licensed under CC BY 4.0.
+Summary: https://creativecommons.org/licenses/by/4.0/
+Full license: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The underlying daily temperatures are public data from NOAA.

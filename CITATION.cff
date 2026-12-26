@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these tables, please cite them as below."
+type: dataset
+title: "Freezing nights near Woodstock, Georgia, 2001-02 to 2025-26: counts from two NOAA airport stations"
+authors:
+  - name: "Woodstock Water Damage Restoration"
+    website: "https://waterdamagewoodstockga.com"
+date-released: 2026-12-25
+version: "1.0.0"
+license: CC-BY-4.0
+url: "https://waterdamagewoodstockga.com/research/freezing-nights-woodstock-ga"
+doi: 10.5281/zenodo.25631866
+keywords:
+  - freezing nights
+  - minimum temperature
+  - frozen pipes
+  - Georgia
